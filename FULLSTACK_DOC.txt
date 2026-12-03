@@ -1,0 +1,273 @@
+DATE:03.12.2026
+========================================================================
+FULL STACK JAVA
+==========================================================================
+FULL STACK DEVELOPER 
+LEARNING CURVE
+=======================================
+MAVEN====BUILD TOOL
+DATABASE
+JDBC
+HIBERNATE =====================IDE :STS
+SPRING
+SPRING BOOT
+POSTMAN==REST API TOOL
+========================================
+JAVASCRIPT
+ES6  ==========================IDE:VSCODE
+REACT
+=======================================
+INTEGRATE REACT WITH SPRING BOOT USING PROJECT
+=================================================
+MAVEN
+===================================================
+MAVEN IS A BUILD TOOL
+PURPOSE
+==============================================
+TO AUTOMATE PROJECT BUILDING PROCESS.
+PROJECT BUILDING PROCESS
+===============================================
+1.DOLWNLOAD THE JAR FILES
+2.COMPILE THE SOURCE CODE
+3.EXECUTE THE TEST CASES
+4.PACKAGE INTO JAR/WAR FILES
+TERM
+======================================================
+GROUP ID==ORGANIZATION NAME
+ARTIFACT ID===NAME OF THE PROJECT
+VERSION===TWO TYPES
+           SNAPSHOT===UNDER DEVELOPING
+           RELEASE
+DEPENDENCY===EXTERNAL LIBRARIES
+REPOSITITORIES===LOCATION OF JAR FILES
+THREE TYPES OF REPOSITORIES
+====================================
+LOCAL REPOSITORY===HDD
+CENTRAL REPOSITORY===CLOUD
+REMOTE REPOSITORY===COMPANY WILL CREATE THE REPOSITORY
+
+pom.xml===PROJECT OBJECT MODEL
+IT IS THE HEART OF THE MAVEN WHERE THE DEPENDENCIES,PLUGIN TO BE ADDED
+
+MAVEN CAN BE DONE BY TWO WAYS
+====================================
+1.USING MVN COMMAND IN COMMAND PROMPT
+2.IDE
+LIFE CYCLE PHASES
+========================================
+clean 
+compile
+test
+package
+install
+deploy 
+GOAL
+=============
+clean
+compile
+package
+==================================================================
+CREATE A MAVEN PROJECT
+GROUP ID:com.yourname
+ARTIFACT ID:MavenDemo
+DEPENDENCY ADD:Mysql,Spring Core
+CREATE A JAR FILE
+THEN AGAIN ADD HIBERNATE DEPENDENCY
+RECREATE THE JAR FILE
+=================================================================
+DBMS====DATABASE MANAGEMENT SYSTEM
+RDBMS===RELATIONAL DATABASE MANAGEMENT SYSTEM
+SQL==STRUCTURED QUERY LANGUAGE
+  ====NON PROCEDURAL LANGUAGE 
+    ONLY WHAT PART IS KNOWN TO US
+SELECT * FROM EMP;
+
+SQL COMMANDS
+================================
+DDL==DATA DEFINATION LANGUAGE===CREATE,ALTER,RENAME,DROP,TRUNCATE,PURGE
+DML==DATA MANIPULATION LANGUAGE===INSERT,UPDATE,DELETE,MERGE
+DATA RETRIEVAL===SELECT
+TCL===TRANSACTION CONTROL LANGUAGE===COMMIT,ROLLBACK,SAVEPOINT
+DCL==DATA CONTROL LANGUAGE==GRANT,REVOKE
+
+DATA TYPES IN MYSQL
+=====================
+ARUP
+CHAR(25)======
+CHAR(1)==GENDER==M/F
+         MARITAL STATUS==Y/N
+VARCHAR(25)
+INT
+DOUBLE
+DATE
+TIMESTAMP
+CONSTRAINTS
+=================================
+LOGIN IN MYSQL 
+=======================
+THREE WAYS
+=============================
+1.COMMAND PROMPT
+2.MYSQL COMMAND LINE CLIENT
+3.MYSQL WORKBENCH
+
+ SHOW DATABASES;
+CREATE DATABASE FSJDB;
+
+CREATE TABLE CUSTOMER
+(CID VARCHAR(10),
+ CNAME VARCHAR(25),
+ CPHNO VARCHAR(10));
+mysql> DESC CUSTOMER;
++-------+-------------+------+-----+---------+-------+
+| Field | Type        | Null | Key | Default | Extra |
++-------+-------------+------+-----+---------+-------+
+| CID   | varchar(10) | YES  |     | NULL    |       |
+| CNAME | varchar(25) | YES  |     | NULL    |       |
+| CPHNO | varchar(10) | YES  |     | NULL    |       |
++-------+-------------+------+-----+---------+-------+
+INSERT INTO CUSTOMER VALUES('C1','ROBIN','656556');
+mysql> SELECT * FROM CUSTOMER;
++------+-------+--------+
+| CID  | CNAME | CPHNO  |
++------+-------+--------+
+| C1   | ROBIN | 656556 |
++------+-------+--------+
+INSERT INTO CUSTOMER VALUES('C2','ALOKE','3454545');
+mysql> SELECT * FROM CUSTOMER;
++------+-------+---------+
+| CID  | CNAME | CPHNO   |
++------+-------+---------+
+| C1   | ROBIN | 656556  |
+| C2   | ALOKE | 3454545 |
++------+-------+---------+
+
+mysql> SELECT * FROM CUSTOMER;
++------+-------+---------+
+| CID  | CNAME | CPHNO   |
++------+-------+---------+
+| C1   | ROBIN | 656556  |
+| C2   | ALOKE | 3454545 |
+| C1   | ROBIN | 656556  |
++------+-------+---------+
+CONSTRAINT
+=========================================================
+BEFORE INSERTING DATA INTO TABLE YOU HAVE TO SATISFY CERTAIN RULES AND REGULATIONS
+TYPES OF CONSTRAINTS
+======================================================
+1.PRIMARY KEY==IT CAN'T ACCEPT NULL VALUE AS WELL AS DUPLICATE VALUE
+2.NOT NULL======YOU CAN'T LEFT TO THE BLANK
+3.CHECK CONSTRAINT===IT WILL SUPPORT PREDEFINED VALUES
+                     GENDER==M/F
+4.UNIQUE KEY====DOES NOT ACCEPT DUPLICATE VALUE BUT ACCEPT NULL VALUE
+5.FOREIGN KEY===IT WILL ACCEPT ONLY PRIMARY KEY VALUES
+============================================================================
+CREATE TABLE PRODUCT
+(PID  VARCHAR(10),
+ PNAME VARCHAR(25) NOT NULL,
+ PQTY   DECIMAL,
+ PRICE  DECIMAL,
+ CONSTRAINT PRODUCT_PID_PK PRIMARY KEY(PID));
+mysql> DESC PRODUCT;
++-------+---------------+------+-----+---------+-------+
+| Field | Type          | Null | Key | Default | Extra |
++-------+---------------+------+-----+---------+-------+
+| PID   | varchar(10)   | NO   | PRI | NULL    |       |
+| PNAME | varchar(25)   | NO   |     | NULL    |       |
+| PQTY  | decimal(10,0) | YES  |     | NULL    |       |
+| PRICE | decimal(10,0) | YES  |     | NULL    |       |
++-------+---------------+------+-----+---------+-------+
+
+INSERT INTO PRODUCT VALUES('P1','TV',5,25000.00);
+INSERT INTO PRODUCT VALUES('P2','TAB',18,18000.00);
+INSERT INTO PRODUCT VALUES('P3','REFRIGERATOR',12,27000.00);
+INSERT INTO PRODUCT VALUES('P4','CONVECTION',6,22000.00);
+INSERT INTO PRODUCT VALUES('P5','TV',15,32000.00);
+INSERT INTO PRODUCT VALUES('P6','TAB',25,25000.00);
+mysql> SELECT * FROM PRODUCT;
++-----+--------------+------+-------+
+| PID | PNAME        | PQTY | PRICE |
++-----+--------------+------+-------+
+| P1  | TV           |    5 | 25000 |
+| P2  | TAB          |   18 | 18000 |
+| P3  | REFRIGERATOR |   12 | 27000 |
+| P4  | CONVECTION   |    6 | 22000 |
+| P5  | TV           |   15 | 32000 |
+| P6  | TAB          |   25 | 25000 |
++-----+--------------+------+-------+
+CREATE TABLE ORDER_DTLS
+(OID VARCHAR(10),
+ PID VARCHAR(10),
+ OQTY INT,
+ ODT  DATE,
+ CONSTRAINT ORDER_DTLS_OID_PK PRIMARY KEY(OID),
+ CONSTRAINT ORDER_DTLS_PID FOREIGN KEY(PID) REFERENCES PRODUCT(PID)
+);
+
+mysql> DESC ORDER_DTLS;
++-------+-------------+------+-----+---------+-------+
+| Field | Type        | Null | Key | Default | Extra |
++-------+-------------+------+-----+---------+-------+
+| OID   | varchar(10) | NO   | PRI | NULL    |       |
+| PID   | varchar(10) | YES  | MUL | NULL    |       |
+| OQTY  | int         | YES  |     | NULL    |       |
+| ODT   | date        | YES  |     | NULL    |       |
++-------+-------------+------+-----+---------+-------+
+INSERT INTO ORDER_DTLS VALUES('O1','P1',2,'2026-12-03');
+INSERT INTO ORDER_DTLS VALUES('O2','P2',1,'2026-12-03');
+
+mysql> SELECT * FROM PRODUCT;
++-----+--------------+------+-------+
+| PID | PNAME        | PQTY | PRICE |
++-----+--------------+------+-------+
+| P1  | TV           |    5 | 25000 |
+| P2  | TAB          |   18 | 18000 |
+| P3  | REFRIGERATOR |   12 | 27000 |
+| P4  | CONVECTION   |    6 | 22000 |
+| P5  | TV           |   15 | 32000 |
+| P6  | TAB          |   25 | 25000 |
++-----+--------------+------+-------+
+mysql> SELECT * FROM ORDER_DTLS;
++-----+------+------+------------+
+| OID | PID  | OQTY | ODT        |
++-----+------+------+------------+
+| O1  | P1   |    2 | 2026-12-03 |
+| O2  | P2   |    1 | 2026-12-03 |
++-----+------+------+------------+
+UPDATE PRODUCT SET PQTY=5,PRICE=28000 WHERE PID='P6';
+
+mysql> SELECT * FROM PRODUCT;
++-----+--------------+------+-------+
+| PID | PNAME        | PQTY | PRICE |
++-----+--------------+------+-------+
+| P1  | TV           |    5 | 25000 |
+| P2  | TAB          |   18 | 18000 |
+| P3  | REFRIGERATOR |   12 | 27000 |
+| P4  | CONVECTION   |    6 | 22000 |
+| P5  | TV           |   15 | 32000 |
+| P6  | TAB          |    5 | 28000 |
++-----+--------------+------+-------+
+DELETE FROM PRODUCT WHERE PID='P6';
+WHERE CLAUSE
+============================================================================
+SELECT * FROM PRODUCT WHERE PNAME='TAB';
+SELECT * FROM PRODUCT WHERE PNAME IN('TAB','TV');
+SELECT * FROM PRODUCT WHERE PNAME NOT IN('TAB','TV');
+SELECT * FROM PRODUCT WHERE PNAME='TV' AND PRICE>25000;
+================================================================================
+JOINING
+========================================================================
+GETTING THE DATA FROM MULTIPLE TABLES USING COMMON FIELDS
+TYPES OF JOINING
+==============================================
+1.EQUI JOIN===BOTH THE TABLES COMMON DATA
+SELECT P.PID,P.PNAME,P.PQTY,P.PRICE,O.OID,O.ODT,O.OQTY,P.PRICE*O.OQTY SALESPRICE
+FROM PRODUCT P,ORDER_DTLS O
+WHERE P.PID=O.PID;
++-----+-------+------+-------+-----+------------+------+------------+
+| PID | PNAME | PQTY | PRICE | OID | ODT        | OQTY | SALESPRICE |
++-----+-------+------+-------+-----+------------+------+------------+
+| P1  | TV    |    5 | 25000 | O1  | 2026-12-03 |    2 |      50000 |
+| P2  | TAB   |   18 | 18000 | O2  | 2026-12-03 |    1 |      18000 |
++-----+-------+------+-------+-----+------------+------+------------+
+
