@@ -270,4 +270,139 @@ WHERE P.PID=O.PID;
 | P1  | TV    |    5 | 25000 | O1  | 2026-12-03 |    2 |      50000 |
 | P2  | TAB   |   18 | 18000 | O2  | 2026-12-03 |    1 |      18000 |
 +-----+-------+------+-------+-----+------------+------+------------+
+SOFTWARE REQUIRED
+====================================================================
+JAVA17
+MYSQL
+IDE:STS
+IDE:VSCODE
+TOOLS:POSTMAN
+TOOLS:MAVEN
+===========================================================================
+DATE:04.12.2026
+=========================================================================
+
+JDBC
+====================================
+JAVA DATABASE CONNECTIVITY
+JDBC PROGRAMMING ONE PACKAGE NEED TO BE IMPORT
+============================================
+import java.sql.*;
+LIST OF INTERFACES
+==============================================
+1.Connection=================TO ESTTABLISTH CONNECTION WITH  CONNECTION
+2.Statement================TO EXECUTE SQL STATEMENT
+3.PreparedStatement=======TO EXECUTE PRECOMPILED SQL STATEMENT
+4.ResultSet================STORE DATA IN RESULTSET
+5.ResultSetMetaData========GIVE DETAILS INFORMATION OF RESULTSET
+6.DatabaseMetaData=========GIVE DETAILS INFORMATION OF DATABASE
+7.CallableStatement=========TO EXECUTE STORED PROCEDURE
+CLASSES
+===================================================
+1.DriverManager===REGISTER AND LOAD THE JDBC DRIVER
+2.Date=======DEALS WITH DATE DATA TYPE
+3.TimeStamp===DEALS WITH DATE AND TIME
+ EXCEPTION HANDLE HERE
+=============================================
+1.ClassNotFoundException
+2.SQLException
+TYPES OF JDBC DRIVER
+==============================================
+1.TYPE-I
+2.TYPE-II
+3.TYPE-III
+4.TYPE-IV
+======
+STEPS OF COMMUNICATION
+=====================================================
+1.import java.sql.*;
+2.REGISTER AND LOAD THE JDBC DRIVER
+3.ESTABLISH THE CONNECTION
+4.CREATE THE STATEMENT
+5.EXECUTE STATEMENT
+6.STORING DATA INTO RESULTSET
+7.CLOSE STATEMENT AND CONNECTION
+===========================================
+JDBC CONFIGURATION
+=============================
+DATABASE:JDBCDB
+USERNAME:root
+PASSWORD:arindam
+PORT NUMBER:3306
+TABLE:CUSTOMER
+CID   VARCHAR 10  PRIMARY KEY
+CNAME VARCHAR 25   NOT NULL
+CPHNO VARCHAR10    NOT NULL
+=======================================
+ CREATE DATABASE JDBCDB;
+ USE JDBCDB;
+ CREATE TABLE CUSTOMER
+(CID  VARCHAR(10),
+ CNAME VARCHAR(25) NOT NULL,
+ CPHNO VARCHAR(10) NOT NULL,
+ CONSTRAINT CUSTOMER_CID_PK PRIMARY KEY(CID));
+DESC CUSTOMER;
++-------+-------------+------+-----+---------+-------+
+| Field | Type        | Null | Key | Default | Extra |
++-------+-------------+------+-----+---------+-------+
+| CID   | varchar(10) | NO   | PRI | NULL    |       |
+| CNAME | varchar(25) | NO   |     | NULL    |       |
+| CPHNO | varchar(10) | NO   |     | NULL    |       |
++-------+-------------+------+-----+---------+-------+
+  INSERT INTO CUSTOMER VALUES('C1','ARUP','566556');
+  INSERT INTO CUSTOMER VALUES('C2','RAMAN','4454545'); 
+SELECT * FROM CUSTOMER; 
++-----+-------+---------+
+| CID | CNAME | CPHNO   |
++-----+-------+---------+
+| C1  | ARUP  | 566556  |
+| C2  | RAMAN | 4454545 |
++-----+-------+---------+
+MAVEN IMPLEMENTATION
+====================================
+GROUP ID:com.yourname
+Artifact ID:JDBCDEMO
+PACKAGE:com.yourname
+DEPENDENCY ADDED:MYSQL 
+
+GROUP ID:com.yourname
+ARTIFACT ID:HibernateAll
+PACKAGE:com.yourname
+DEPENDENCY ADDED
+==============================
+HIBERNAMECORE
+MYSQL
+
+HIBERNATE
+===================================================
+HIBERNATE IS AN ORM TOOL
+ORM==OBJECT RELATIONAL MAPPING 
+IN THE MARKET ORM TOOLS USE
+=================================
+1.HIBERNATE
+2.IBATIS
+3.JDO
+4.TOPLINK
+HEAVY WEIGHT
+=====================================
+.java===java compiler===.class===container===.java===.class==o/p
+LIGHT WEIGHT 
+==========================================================
+.java===java compiler===.class===container===.class==O/P
+YOU CAN WRITE HIBERNATE EITHER USING PURE HIBERNATE OR JPA
+JPA===JAVA PERSISTANCE API
+CREATE DATABASE HBJDB;
+USE HBJDB;
+com.yourname.entity
+com.yourname.client
+MAPPING IN HIBERNATE
+===========================================
+1.ONE TO ONE MAPPING
+2.ONE TO MANY MAPPING
+3.MANY TO ONE MAPPING
+4.MANY TO MANY MAPPING 
+
+@Value("#{${category}}")
+category={"MANAGER":10.5}
+loc={"WB":"KOLKATA"}
 
