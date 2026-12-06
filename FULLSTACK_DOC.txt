@@ -406,3 +406,136 @@ MAPPING IN HIBERNATE
 category={"MANAGER":10.5}
 loc={"WB":"KOLKATA"}
 
+
+DATE:05.12.2026
+==============================================================
+MAPPING
+=================================
+ONE TO ONE MAPPING
+ONE TO MANY MAPPING
+MANY TO MANY MAPPING
+MANY TO ONE MAPPING
+================================================
+CRUD OPERATION
+========================
+INSERT
+UPDATE
+DELETE
+FETCH
+Product
+pid   varchar  10  primary key   
+pname varchar  25  not null
+pqty
+price
+FECTHING DATA IN HIBERNATE CAN DONE IN THREE WAYS
+=================================================
+1.HQL==HIBERNATE QUERY LANGUAGE========IT KNOWS THE CLASS
+2.JPQL==JAVA PERSISTANCE QUERY LANGUAGE==IT KNOWS THE CLASS
+3.NATIVE SQL===NORMAL SQL  =====ONLY TABLE
+===============================================================================
+SPRING
+================================================================================
+TYPES OF APPLICATION
+==================================================================
+1.DESKTOP APPLICATION====CORE JAVA,AWT,SWING,SPRING
+2.WEB APPLICATION========SERVLET,JSP,HTML,CSS,JAVASCRIPT,SPRING WEB MVC
+3.ENTERPRISE APPLICATION==EJB,SPRING CONTEXT
+SPRING
+=============================================================
+SPRING IS AN OPEN SOURCE LIGHT WEIGHT DEPENDENCY INJECTION BASED FRAMEWORK SOFTWARE
+TO DEVELOP JAVA/JEE BASED ENTERPRISE APPLICATION
+HEAVY WEIGHT
+.java==compiler==.class===container===.java===.class==o/p
+LIGHT WEIGHT
+==================================================
+.java==java compiler===.class==container====use the earlier .class===o/p
+FRAMEWORK
+================================================================
+TECHNOLOGIES+DESIGN PATTERN
+TECHNOLOGIES
+=================
+WEB==SERVLET,JSP
+MAIL==JAVA MAIL
+SMS===JMS
+DESIGN PATTERN==MVC,DAO DTO 
+DEPENDENCY
+==================================
+INSTANCE VARIABLE IN SPRING BEAN CLASS CALLED DEPENDENCY
+DEPENDENCY INJECTION
+===============================================
+PROVIDE THE DATA INTO DEPENDENCY IS CALLED DEPENDENCY INJECTION
+TYPES OF DEPENDENCY INJECTION
+===================================
+1.PRIMITIVE TYPES
+2.COLLECTION TYPES
+   LIST===MULTIPLE VALUES .DUPLICATION ALLOWED
+   SET====MULTIPLE VALUES.NO DUPLICATION
+   MAP====COMBINATION OF KEY & VALUE PAIR.WHERE KEYS ARE NOT DUPLICATED
+          EX:"TV":25000.00
+   PROPERTIES:COMBINATION OF KEY & VALUE PAIR.WHERE KEYS ARE NOT DUPLICATED
+              HERE BOTH KEY & VALUE ARE STRING
+3.CONSTRUCTOR INJECTION
+4.INTERFACE INJECTION
+5.METHOD INJECTION
+FEATURES OF SPRING
+===========================================
+SPRING IS CONTAINER MANAGEMENT SYSTEM
+CONTAINER MANAGEMENT SYSTEM
+=========================================
+1.SCAN THE CLASSES
+2.CREATE THE OBJECT
+3.PROVIDE THE DATA INTO THE OBJECT
+4.LINK BETWEEN OBJECT
+5.DESTROY THE OBJECT
+CONTAINER ARE IN SPRING
+============================
+1.BeanFactory============LEGACY====================================INTERFACE
+2.Application Context====IS ALSO CALLED INVERSION CONTROL(IOC)=== INTERFACE
+MODULE IN SPRING
+=================================================
+1.SPRING CORE
+2.SPRING DAO
+3.SPRING AOP
+4.SPRING ORM
+5.SPRING CONTEXT
+6.SPRING WEB
+7.SPRING MVC
+===========================================================
+SPRING CORE
+=============================================
+THE RULES AND REGULATION PROVIDES HOW TO WRITE THE SPRING CODE
+SPRING BEAN
+=======================
+CLASS+RULES GIVEN BY JAVA
+RULES
+=============================
+1.CLASS SHOULD BE PUBLIC
+2.DEPENDENCIES ARE PRIVATE
+3.DEFAULT CONSTRUCTOR
+4.PARAMETERISED CONSTRUCTOR
+5.GETTER() SETTER()
+6.toString()
+7.hascode()
+8.equals()
+=====================================================
+MAVEN PROJECT
+============================
+GROUP ID:com.yourname
+ARTIFACT ID:SpringAll
+PACKAGE:com.yourname
+DEPENDENCY ADDED:SPRING CORE
+==========================================================
+ACCESSING THE PROPERTIES FILE
+
+src/main/resources===application.properties
+
+LINKING BETWEEN THE OBJECTS CALLED AUTOWIRE
+TYPES OF AUTOWIRE
+===========================
+BYNAME
+BYTYPE
+AUTODETECT
+CONSTRUCTOR
+NO WIRE
+
+
