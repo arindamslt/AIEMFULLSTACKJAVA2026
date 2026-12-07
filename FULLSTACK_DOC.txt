@@ -595,4 +595,32 @@ myapp:
   uname: root
   pass: arindam
 
+YML IS BETTER THAN PROPERTIES FILE
+====================================================
+1.MORE READABLE
+2.INDEX DUPLICATION REMOVED
+===================================================== 
+TO COMMUNICATE DATABASE
+======================================================
+LOGIN MYSQL
+================
+CREATE DATABASE BOOTJDB;
+USE BOOTJDB;
+SHOW TABLES;
+CREATE TABLE ACCOUNT
+(ACCNO  VARCHAR(10),
+ CNAME  VARCHAR(25) NOT NULL,
+ BALANCE DECIMAL,
+ CONSTRAINT ACCOUNT_ACCNO_PK PRIMARY KEY(ACCNO));
+mysql> DESC ACCOUNT;
++---------+---------------+------+-----+---------+-------+
+| Field   | Type          | Null | Key | Default | Extra |
++---------+---------------+------+-----+---------+-------+
+| ACCNO   | varchar(10)   | NO   | PRI | NULL    |       |
+| CNAME   | varchar(25)   | NO   |     | NULL    |       |
+| BALANCE | decimal(10,0) | YES  |     | NULL    |       |
++---------+---------------+------+-----+---------+-------+
+ARTIFACT ID:BootJDBC
+PACKAGE & GROUP ID:com.yourname
+
 
