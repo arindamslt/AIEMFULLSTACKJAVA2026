@@ -1,0 +1,21 @@
+Main Differences
+Feature	               CrudRepository	      JpaRepository
+Basic CRUD	           Yes	                    Yes
+Save multiple records	   Yes	                    Yes
+Find by ID	           Yes	                      Yes
+Delete operations	   Yes	                     Yes
+Pagination	            No	                     Yes
+Sorting	                    No	                      Yes
+Flush support	            No	                       Yes
+Batch delete	           No	                       Yes
+JPA-specific functionality	Limited	               Yes
+
+Additional methods IN JPA REPOSITORY:
+Method	Purpose
+flush()	Synchronize persistence context with database
+saveAndFlush()	Save entity and flush changes
+deleteAllInBatch()	Delete all entities using batch operation
+deleteAllByIdInBatch()	Delete entities by IDs in batch
+getReferenceById()	Get an entity reference by ID
+findAll(Pageable)	Retrieve paginated records
+findAll(Sort)	Retrieve sorted records

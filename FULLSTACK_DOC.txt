@@ -535,5 +535,64 @@ BYTYPE
 AUTODETECT
 CONSTRUCTOR
 NO WIRE
+================================================================
+DATE:07.12.2026
+=================================================================
+MAVEN
+MYSQL
+JDBC
+HIBERNATE
+SPRING
+================================================================
+LIMITATION OF SPRING
+==================================================================
+1.WE NEED LOT  OF JAR FILES WITH COMPATIBLE VERSION
+2.WE HAVE TO CONFIGURE LOT OF THING
+3.WE DEPLOY THE PROJECT INTO EXTERNAL SERVER
+SPRING BOOT
+=============================================
+SPRING BOOT IS ARCHIETECTURAL STYLE BUILD ON THE TOP THE SPRING
+ADVANTAGE OF SPRING BOOT
+=============================================
+
+1.STARTER DEPENDENCY
+=========================================
+JAR FILES OF DIFFERENT MODULES ARE GROUP TOGETHER INTO SINGLE MODULE
+EX:SPRINGBOOTSTARTERWEB
+   SPRINGBOOTSTARTERTEST
+2.AUTOCONFIGURATION
+=======================================================================
+BY DEFAULT IN SPRING AUTOCONFIGURE IS DISABLE
+TO ENABLE IT @EnableAutoConfiguration
+3.EMBEDDED SERVER
+=====================
+PURPOSE OF SPRING BOOT
+====================================
+RAD==RAPID APPLICATION DEVELOPMENT
+@SpringBootApplication
+============================================
+COMBINATION OF THREE ANNOTATION
+@Configuration
+@EnableAutoConfiguration
+@ComponentScan
+HOW CAN I CREATE THE SPRING BOOT PROJECT
+===========================================
+1.MAVEN===================
+2.SPRING INITIALIZER===    https://start.spring.io
+3.SPRING BOOT STARTER===
+ReadingPropertiesFile
+
+.properties file
+.yml file
+.yaml file
+
+application.yml
+==================================
+myapp:
+ data:
+  driver: com.mysql.cj.Driver
+  url: localhost:3306/db
+  uname: root
+  pass: arindam
 
 
