@@ -622,5 +622,67 @@ mysql> DESC ACCOUNT;
 +---------+---------------+------+-----+---------+-------+
 ARTIFACT ID:BootJDBC
 PACKAGE & GROUP ID:com.yourname
+================================================================
+SPRING BOOT OR SPRING SCOPE
+==============================================================
+1.PROTOTYPE====
+2.SINGLETON
+3.SESSION=======WEB
+4.REQUEST
+5.GLOBAL SESSION===WEB
+==============================================================
+ARTIFACT ID:BootScope
+PACKAGE:com.yourname
+GROUP ID:com.yourname
+NO EXTRA DEPENDENCY REQUIRED
+=====================================================
+SPRING
+HIBERNATE
+MYSQL
+SPRING BOOT
+=========================================================
+DATA JPA
+==========================================
+TO COMMUNICATE ORM APPLICATION
+IT'S GIVEN TWO INTERFACE
+=======================================
+1.CrudRepository<T,ID>
+=================================
+LIST OF METHOD
+==================================
+1.findAll()
+2.findById()
+3.save()
+4.delete()
+2.JPARepository<T,ID>
+====================================
+in addition to the crud operation you can do sorting and paging
+1.findAll()
+2.findById()
+3.save()
+4.delete()
+5.flush()
+6.saveAndFlush()
+7.save(paging)
+
+SPRING BOOT PROJECT
+=======================
+GROUPID:com.yourname
+package:com.youname
+ARTIFACT ID:BootDataJPA
+DEPENDENCY REQUIRED
+=====================
+MYSQL
+DATA JPA
+ 
+com.arindam.model=====Student==ENTITY/MAPPING CLASS OF HIBERNATE
+com.arindam.repository===StudentRepository====INTERFACE
+com.arindam.service====StudentService======CLASS
+
+
+
+
+
+
 
 
