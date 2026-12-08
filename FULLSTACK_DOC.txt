@@ -678,6 +678,140 @@ DATA JPA
 com.arindam.model=====Student==ENTITY/MAPPING CLASS OF HIBERNATE
 com.arindam.repository===StudentRepository====INTERFACE
 com.arindam.service====StudentService======CLASS
+DATE:08.12.2026
+================================================================
+REST API
+================================================================
+REST===REPRESENTATIONAL STATE TRANSFER
+RESTFULL WEBSERVICE
+WEBSERVICE
+==================================================================
+TO COMMUNICATE BETWEEN TWO INTEROPERABLE APPLICATION.
+TYPES OF WEBSERVICE
+=============================
+TWO TYPES OF WEBSERVICE
+1.SOAP===SIMPLE ACCESS OBJECT PROTOCOL====SUPPORT ONLY XML
+2.REST===REPRESENTATIONAL STATE TRANSFER===SUPPORT BOTH XML AND JSON
+HTTP METHODS
+==================================================
+1.GET=====GETTING THE VALUE
+2.POST====STORING THE VALUE
+3.PUT=====UPDATING THE VALUE
+4.DELETE===DELETE THE VALUE
+5.PATCH====PARTIAL UPDATE
+ERROR
+===================================================
+1.404===DATA NOT FOUND
+2.500===INTERNAL SERVER ERROR
+3.200====OK
+===================================================
+THERE ARE TWO TYPES OF URL
+====================================================
+ACTION BASED URL
+=====================================================
+http://www.abc.com?1d=1
+                   QUERY PARAMATER
+RESOURCE BASED URL
+=======================================
+http://www.abc.com/1
+                   PATH VARIABL
+FLOW OF THE REST API
+================================================
+REST CONTROLLER
+=======================================
+DATABASE CREATION
+======================================
+CREATE DATABASE RESTDBS;
+USE RESTDBS;
+SHOW TABLES;
+SPRING BOOT PROJECT
+===============================
+GROUP ID:com.yourname
+PACKAGE NAME:com.yourname
+ARTIFACT ID:RESTAPI
+DEPENDENCY ADDED
+=======================================================================
+1.MYSQL
+2.SPRING DATA JPA
+3.SPRING WEB
+4.SPRING DEV TOOLS
+
+com.arindam.model====Product===class
+com.arindam.repository==ProductRepository====Interface
+com.arindam.service====ProductService====class
+com.arindam.controller===ProductController====class
+
+http://localhost:1004/product/add
+
+{
+  "pid":"P1",
+  "pname":"TV",
+  "pqty":5,
+  "price":25000.00 
+}
+
+http://localhost:1004/product/fetch/P1
+                                    PATH VARIABLE
+
+http://localhost:1004/product/del/P2===DELETE
+
+http://localhost:1004/product/upd/p1====UPDATE
+pname
+pqty   ======CHANGED
+price
+
+JAVASCRIPT
+========================================================================
+JAVASCRIPT IS A PROGRAMMING LANGUAGE.BEFORE 2010 IT IS CALLED SCRIPTING LANGUAGE.
+NOW JAVASCRIPT ABLE TO COMMUNICATE DATABASE,FRONT END & BACKEND PART.
+PURPOSE
+====================================
+1.DYNAMIC USER INTERFACE
+2.CLIENT SIDE VALIDATION
+3.SERVER SIDE VALIDATION
+4.COMMUNICATE TO WEBSERVER & APPLICATION SERVER
+AREA OF JAVASCRIPT
+=====================================
+1.STAND ALONE APPLICATION
+2.WEB APPLICATION
+3.MOBILE APPLICATION
+4.ML APPS
+JAVASCRIPT RUN TIME ENVIRONMENT
+============================
+NODE JS
+==================================
+VARIABLE IN JAVASCRIPT
+==========================
+PRIMITIVE TYPES:number,string,undefined,symbol,null,boolean
+NON PRIMITIVE TYPES:OBJECT
+
+IDE:VSCODE
+SOFTWARE:NODE JS
+VARIABLE IN JAVASCRIPT CAN BE DECLARED IN THREE WAYS
+=================================================
+VAR
+LET
+CONST
+FUNCTION OF JAVASCRIPT
+======================================
+TYPES OF FUNCTION IN JAVASCRIPT
+====================================
+1.CONCRETE FUNCTION
+2.PARAMETERISED FUNCTION
+3.ANNONYMOUS FUNCTION
+4.CALLBACK FUNCTION
+5.HIGHER ORDER FUNCTION
+FUNCTION EXPRESSION
+
+npx create-react-app appdemo
+
+
+
+
+
+
+
+
 
 
 
