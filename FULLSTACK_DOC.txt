@@ -805,12 +805,51 @@ FUNCTION EXPRESSION
 
 npx create-react-app appdemo
 
+DATE:09.12.2026
+=======================================================================
+DOM
+=======================================================================
+DOCUMENT OBJECT MODEL
+======================================================================
+HTML DOCUMENT CONVERTED TO OBJECT CALLED NODES AND NODES ARE IN TREE  LIKE
+DATA STRUCTURE IS CALLED DOM.
+HTML DOC===BROWSER ENGINE===COMPILE===BYTES==TOKENS===OBJECT(NODES)
+REACT
+==========================================================
+REACT IS A JAVASCRIPT LIBRARY.
+JAVASCRIPT LIBRARY MEANS COLLECTION PREDEFINED CLASSES AND FUNCTIONS
+PURPOSE
+=================================================
+TO CREATE DYNAMIC USER INTERFACE
+FRONT END APPLICATION==REACT+JAVASCRIPT LIBRARIES
+===============================================
+REACT ELEMENT
+===============================================
+React.createElement()
+Class   Function
+REACT ELEMENT====REACTDOM====render()===DOM===DOM+CSSDOM===RENDERING TREE
+JSX=
+===========================================================
+99% SIMILLAR TO HTML
+IT IS WRITTEN WITHIN FUNCTION AND RETURN UI
+JSX===BABEL COMPILER===REACT ELEMENT===REACT DOM===RENDER()====DOM
+REACT COMPONENT ARE TWO TYPES
+1.CLASS COMPONENT
+2.FUNCTIONAL COMPONENT
+RULES ARE IN FUNCTIONAL COMPONENT
+====================================
+1.Function NAME START WITH CAPITAL LETTER
+2.IT RETURN UI OR JSX
 
-
-
-
-
-
+CRA TOOL OR VITE
+===========================================================
+CRA TOOL ADDED ALL LIBRARIES OF JAVASCRIPT FOR REACT
+IT EASY TO MANAGE LIBRARIES
+npm create-react-app appdemo==INSTALLATION
+npx create-react-app appdemo===RUNNING THE TOOL
+============================================================= 
+REACT HOOK
+=========================================================
 
 
 
