@@ -899,9 +899,29 @@ export default Register
 
 
 
+AXIOS
+=======================================================================
+AXIOS IS AN EXTERNAL LIBRARIIES WHICH WILL RETURN PROMISE OBJECT
+IT IS USED COMMINICATE EXTERNAL SOFTWARE LIKE SPRING BOOT,PYTHON,DOT NET ETC
 
+PROMISE OBJECT
+=======================================
+PROJECT HAS TWO CALLBACK FUNCTION ONE IS RESOLVE,REJECT
+EITHER IT WILL BE RETURN RESOLVE() OR REJECT()
 
+INSTALL THE AXIOS
+===========================================
+appdemo>npm install axios
 
+WHEN USING AXIOS
+======================
+METHOD ARE
+===============
+GET
+POST
+PUT
+DELETE
+PATCH
 
 
 
