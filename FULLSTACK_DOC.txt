@@ -851,6 +851,60 @@ npx create-react-app appdemo===RUNNING THE TOOL
 REACT HOOK
 =========================================================
 
+REACT HOOK IS A SPECIAL FUNCTION USED FOR SPECIFIC PURPOSE
+EXAMPLE
+==============================================
+useState()
+useRef()
+useContext()
+useNavigate()
+useCallBack()
+RULES
+==============================
+IT DECLARES TOP OF THE FUNCTIONAL COMPONENT 
+
+DATE:11.12.2026
+=================================================================================
+PROPS
+===================================================
+TRANSFERING THE DATA FROM PARENT COMPONENT TO CHILD COMPONENT.
+IT CAN BE DONE IN THREE WAYS
+================================
+1.PROPS
+2.PROPS DRILLING
+3.USECONTEXT
+4.REDUX
+===================================
+CONDITIONAL RENDERING
+
+npm install bootstrap
+
+import React from 'react'
+
+function Register({ setState}) {
+  return (
+    <div style={{width:"30%",margin:"50px auto"}}>
+      <h2 className='text-primary'>REGISTRATION FORM</h2>
+      <input type='text' className='form-control' placeholder='ENTER YOUR USER NAME'/>
+      <input type='password' className='form-control' placeholder='ENTER THE PASSWORD'/>
+      <input type='text' className='form-control' placeholder='ENTER YOUR NAME'/>
+      <button className='btn btn-outline-primary' onClick={()=>{ 
+        setState(false);
+      }} >REGISTER</button>
+    </div>
+  )
+}
+
+export default Register
+
+
+
+
+
+
+
+
+
 
 
 
