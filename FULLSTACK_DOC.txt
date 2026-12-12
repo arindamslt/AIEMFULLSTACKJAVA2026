@@ -923,13 +923,27 @@ PUT
 DELETE
 PATCH
 
+DATE:12.12.2026
+================================================================================
+USEEFFECT
+================================================================================
+WHEN THE BROWSER IS LOADING AT THE SAME WE WANT TO GET THE DATA.THEN WE NEED
+USE USEEFFECT.USEEEFECT WILL CALL AXIOS AND THE GET DATA.
+ROUTING
+=============================================
+LINKING ONE COMPONENT TO ANOTHER COMPONENT
 
-
-
-
-
-
-
-
-
+INTEGRATE SPRING BOOT WITH REACT JS
+===========================================================================
+OPEN MYSQL
+OPEN STS
+OPEN POSTMAN
+OPEN VSCODE
+==========================================================================
+http://localhost:1004/product/fetch====GET
+http://localhost:1004/product/fetch/P1==GET
+http://localhost:1004/product/add=======POST
+http://localhost:1004/product/del/P6====DELETE
+http://localhost:1004/product/upd/P5=====PUT
+========================================================================
 
