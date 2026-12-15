@@ -1032,11 +1032,10 @@ npx create-react-app eventmgapp
 
 
 
+DELETE FROM EVENT WHERE EVENTID='E2';
 
 
-
-
-
+git push [-[u
 
 
 
