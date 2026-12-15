@@ -946,4 +946,100 @@ http://localhost:1004/product/add=======POST
 http://localhost:1004/product/del/P6====DELETE
 http://localhost:1004/product/upd/P5=====PUT
 ========================================================================
+DATE:15.12.2026
+=======================================================================
+JAVA FULL STACK DEVELOPMENT PROJECT
+=================================
+FRONT END:REACT JS
+BACKEND:SPRING BOOT
+DATABASE:MYSQL
+TOOL:MAVEN,POSTMAN
+=================================================
+PROJECT
+==========================================
+EVENT MANAGEMENT SYSTEM
+TWO TYPES OF USER
+=========================
+1.ADMIN
+2.CLIENT
+ANNOTATION
+==================================================================
+1.@Component
+2.@ComponentScan
+3.@PropertySource
+4.@Value
+5.@Autowire
+6.@Scope
+7.@ConfigurationSource
+8.@SpringBootApplication
+9.@Repository
+10.@Service
+11.@RestController
+12.@Controller
+13.@CrossOrigin
+14.@Entity
+15.@Id
+16.@Column
+17.@GeneratedValue
+18.@Temporal
+19.@OneToOne
+20.@Table
+DATABASE
+=========================================
+CREATE DATABASE EVENTMGDB;
+USE EVENTMGDB;
+SHOW TABLES;
+=========
+SPRING BOOT
+ARTIFACT ID:EventMg
+Package:com.yourname
+DEPENDENCY ADDED
+========
+1.DataJPa
+2.MYSQL
+3.SpringWeb
+4.SpringDevTools
+
+com.arindam.model===Event=class
+com.arindam.repository == EventRepository===interface
+com.arindam.service====EventService===class
+com.arindam.controller===EventController===class
+
+http://localhost:1004/event/add  POST
+
+SELECT * FROM EVENT;
+
+{
+   "eventid":"E2",
+   "eventnm":"BIRTHDAY CEREMONY",
+   "eventdt":"2026-12-30",
+   "eventtm":"5PM",
+   "category":"BIRTHDAY",
+   "venue":"PRAFULLA HALL",
+   "price":800000.00,
+   "imgurl":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Hge7Uf6ZrzBHBixturSne-itPPfubB6Ov3wYU9shXg&s=10"
+
+  
+    
+}
+FRONT EN PROJECT IN VS CODE
+======================
+npx create-react-app eventmgapp
+>eventmgapp>npm install bootstrap
+            npm install  axios
+            npm install react-router-dom
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
