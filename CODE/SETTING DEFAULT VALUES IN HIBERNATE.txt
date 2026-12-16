@@ -1,0 +1,11 @@
+SETTING DEFAULT VALUES IN HIBERNATE
+==========================================
+@PrePersist
+public void setDefaultValues() {
+
+    if (status == null) {
+        status = "PENDING";
+    }
+
+   
+}

@@ -964,26 +964,26 @@ TWO TYPES OF USER
 2.CLIENT
 ANNOTATION
 ==================================================================
-1.@Component
-2.@ComponentScan
-3.@PropertySource
-4.@Value
-5.@Autowire
-6.@Scope
-7.@ConfigurationSource
-8.@SpringBootApplication
-9.@Repository
-10.@Service
-11.@RestController
-12.@Controller
-13.@CrossOrigin
-14.@Entity
-15.@Id
-16.@Column
-17.@GeneratedValue
-18.@Temporal
-19.@OneToOne
-20.@Table
+1.@Component==CREATING THE OBJECT IN SPRING CONTAINER
+2.@ComponentScan===SCAN THE BASE CLASSES
+3.@PropertySource===READING PROPERTIES FILES
+4.@Value======ASSIGNING VALUES TO THE DEPENDENCY
+5.@Autowire=======LINKING BETWEEN OBJECT IN SPRING CONTAINER
+6.@Scope===========SCOPE IN SPRING (SINGLETON,PROTOTYPE,SESSION,GLOBALSESSION,REQUEST)
+7.@ConfigurationSource==READING PROPETIES FILE IN SPRING BOOT
+8.@SpringBootApplication===@Configuration+@AutoConfiguration+@ComponentScan
+9.@Repository====OBJECT CREATION+DATABASE OPERATION
+10.@Service======OBJECT CREATION+TRANSACTION MANAGEMENT
+11.@RestController===REPONSIBLE TO MEET THE REST API APPLICATION
+12.@Controller=======@Controller+@ResponseBody ONLY FOR SPRING MVC APPLICATION
+13.@CrossOrigin======PERMISSION TO GIVE WHEN EXTERNAL APPLICATION CONNECT TO SPRING BOOT
+14.@Entity====TABLE
+15.@Id=======PRIMARY KEY
+16.@Column====CHANGE THE COLUMN PROPERTIES
+17.@GeneratedValue===AUTO GENARATION OF VALUES IN A FIELD
+18.@Temporal====DEALING WITH BOTH DATE AND TIME
+19.@OneToOne===RELATIONSHIP
+20.@Table===WHEN CLASS NAME AND TABLE NAME DIFFERENT
 DATABASE
 =========================================
 CREATE DATABASE EVENTMGDB;
@@ -1035,7 +1035,73 @@ npx create-react-app eventmgapp
 DELETE FROM EVENT WHERE EVENTID='E2';
 
 
-git push [-[u
+SETTING DEFAULT VALUES IN HIBERNATE
+==========================================
+@PrePersist
+public void setDefaultValues() {
+
+    if (status == null) {
+        status = "PENDING";
+    }
+
+   
+}
+
+BOOKING REPOSITORY CODE
+========================================================== 
+@Repository
+public interface BookRepository extends JpaRepository<Booking,Integer> {
+	@Query(
+			nativeQuery = true,
+			value="SELECT B.BID,B.BDT,B.NOOFGUEST,B.UNAME,B.STATUS,E.EVENTID,E.EVENTDT,E.EVENTTM,E.PRICE,E.VENUE FROM EVENT E, BOOKING B WHERE B.EVENTID=E.EVENTID;")
+public List bookingdetails();
+	 @Query(
+		        nativeQuery = true,
+		        value = "SELECT B.BID,B.BDT,B.NOOFGUEST,B.UNAME,B.STATUS," +
+		                "E.EVENTID,E.EVENTDT,E.EVENTTM,E.PRICE,E.VENUE " +
+		                "FROM EVENT E, BOOKING B " +
+		                "WHERE B.EVENTID=E.EVENTID AND B.UNAME=?1"
+		    )
+		    public List<Object[]> bookingUnamedetails(String uname);
+		    @Query("from Booking where uname=:uname")
+	public Booking getStatus(String uname );
+	
+}
+LOG OUT IN REACT JS
+===================================================================================
+const logout = () => {
+
+    // Remove login information
+    sessionStorage.removeItem("username")
+
+    // Navigate to login page
+    window.location.href = "/"
+
+}
+=======================================================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
