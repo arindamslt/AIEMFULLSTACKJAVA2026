@@ -1,0 +1,21 @@
+.nmContainer{
+    /*background-color: red;*/
+    display: flex;
+}
+.nlContainer{
+    background-color: black;
+    color: white;
+    width: 15%;
+}
+.nrContainer
+{
+    background-color: black;
+    color: white;
+    width: 70%;
+    display:flex;
+    a{ 
+        color: white;
+        text-decoration: none;
+        margin: 10px auto;
+    }
+}

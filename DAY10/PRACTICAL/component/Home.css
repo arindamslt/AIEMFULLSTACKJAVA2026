@@ -1,0 +1,41 @@
+.homeContainer{
+      width: 100%;
+    min-height: 100vh;
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_L0l9Yk0vMD9yMqJPymYC-bvzj80DRpqyjia5appfww&s=10");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.homeContent {
+    width: 650px;
+    max-width: 100%;
+
+    padding: 60px 35px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.13);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+.homeButton
+{
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+     font-size: 15px;
+    
+}

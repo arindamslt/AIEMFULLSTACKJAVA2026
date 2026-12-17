@@ -1079,9 +1079,24 @@ const logout = () => {
 
 }
 =======================================================================================
-
-
-
+DATE:17.12.2026
+================================================================================
+EVENT MANAGEMENT CLIENT PART
+==============================================================================
+com.yourname.model====Register====class
+com.yourname.repository===RegisterRepository===Interface
+com.yourname.service=====RegisterService====class
+com.yourname.controller===RegisterController===class
+ONLY ADD DATA
+IN MODEL
+====================
+REGISTER
+========================
+uname===primary key==varchar==10
+pass===not null  varchar===15
+nm====not null   varchar===25
+role===not null  varchar===10 
+=============================================================
 
 
 
