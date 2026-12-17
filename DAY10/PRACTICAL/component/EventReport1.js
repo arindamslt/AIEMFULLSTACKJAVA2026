@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
-
+import Nav from './Nav'
 function EventReport1() {
 
     const [event, setEvent] = useState([]);
@@ -19,7 +19,7 @@ function EventReport1() {
 
     return (
         <div className="container mt-5">
-
+           <Nav/>
             <h2 className="text-center text-secondary mb-4">
                 AVAILABLE EVENTS
             </h2>

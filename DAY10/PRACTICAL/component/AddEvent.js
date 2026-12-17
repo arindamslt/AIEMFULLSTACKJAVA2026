@@ -1,6 +1,7 @@
 import React from 'react'
 import axios from 'axios'
 import { useState } from 'react'
+import Nav from './Nav'
 function AddEvent() {
     let[eventdata,setEventData]=useState({ 
         eventid:"",
@@ -38,7 +39,8 @@ function AddEvent() {
         })
     }
   return (
-    <div style={{width:"30%",margin:"50px auto"}}>
+    <div style={{width:"60%",margin:"50px auto"}}>
+      <Nav/>
       <h2 className='text-secondary'>ADD EVENT</h2>
       <input type='text' value={eventdata.eventid} 
       className='form-control' placeholder='ENTER THE EVENT ID'

@@ -2,6 +2,7 @@ import React from 'react'
 import { useEffect } from 'react'
 import axios from 'axios'
 import { useState } from 'react'
+import Nav from './Nav'
 function EventReport() {
     let[eventdata,setEventData]=useState([]);
     useEffect(()=>{ 
@@ -18,6 +19,7 @@ function EventReport() {
 
   return (
     <div style={{width:"50%",margin:"50px auto"}}>
+        <Nav/>
       <h2 className='text-success'>LIST OF AVAILABLE EVENTS</h2>
       { 
         eventdata.length>0 ?
